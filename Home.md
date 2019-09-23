@@ -6,7 +6,7 @@ Let us analyze the functionality and significant aspects of a VPN connection in 
 
 ### What is VPN?
 
-VPN (Virtual Private Network) is a Network privacy system that secures your Network Infrastructure. It protects you from identity and data theft by modifying and encrypting them from external parties. 
+[VPN](https://vpnstore.com) is a Network privacy system that secures your Network Infrastructure. It protects you from identity and data theft by modifying and encrypting them from external parties. 
 
 Dissecting this terminology into further chunks will give you a detailed picture about it.
  
