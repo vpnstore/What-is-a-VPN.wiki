@@ -6,7 +6,7 @@ Let us analyze the functionality and significant aspects of a VPN connection in 
 
 ### What is VPN?
 
-[VPN](https://vpnstore.com) is a Network privacy system that secures your Network Infrastructure. It protects you from identity and data theft by modifying and encrypting them from external parties. 
+VPN is a Network privacy system that secures your Network Infrastructure. It protects you from identity and data theft by modifying and encrypting them from external parties. 
 
 Dissecting this terminology into further chunks will give you a detailed picture about it.
  
@@ -22,7 +22,7 @@ Initially, it was Business VPN that had a huge demand in the market, as organiza
 
 The Internet connection through your Internet Service Provider or a Public Wi-Fi is not necessarily a secured one. After establishing the VPN connection on your mobile device or desktop, VPN’s secure server accesses the Internet on your behalf by masking your IP address, location, and other sensitive information, using a secure tunnel. It thus encrypts your connection before reaching the Internet, thereby enabling anonymity and ensuring online privacy.
 
-In general, VPN protocols function based on three major concepts.
+In general, [VPN Protocols](https://vpnstore.com/vpn-protocols/) function based on three major concepts.
 
 **Encryption** - The user data that is sent to the receiving end is secured using encryption.
 
